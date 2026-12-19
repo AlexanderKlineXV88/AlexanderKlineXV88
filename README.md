@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm AlexanderKlineXV88 🍃
 
-<!--
-**AlexanderKlineXV88/AlexanderKlineXV88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · Python & SQL
 
-Here are some ideas to get you started:
+**Languages:** Learning Portuguese
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Julia, SQL, R, Kotlin, Scala, Zig
+
+**Things I'm into:** APIs and distributed systems
+
+**Quick intro:** Creative coder · Python & SQL.
+
+Thanks for stopping by!
